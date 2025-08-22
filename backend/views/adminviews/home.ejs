@@ -1,0 +1,72 @@
+<%- include('../partials/header.ejs') %>
+    <%- include('./mynav')%>
+        <section>
+            <h1 align="center">ADMIN home page</h1>
+            
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>user id</th>
+                        <th>user name</th>
+                        <th>user gender</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% userdata.forEach((user)=>{  %>
+
+                            <tr>
+                                <td>
+                                    <%= user.uid %>
+                                </td>
+                                <td>
+                                    <%= user.unm  %>
+                                </td>
+                                <td>
+                                    <%= user.gender %>
+                                </td>
+                            </tr>
+                        <% }) %>
+                </tbody>
+            </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <% if(isvalid) { %>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius hic distinctio odit? Vero ratione neque doloribus consequuntur eum blanditiis minima!
+                </p>
+                <h3>user id and password is valid</h3>
+
+                <% } else { %>
+                    <h3>
+                        invalid user id and password
+                    </h3>
+                    <% } %>
+
+        </section>
+
+<%- include('../partials/footer.ejs')%>

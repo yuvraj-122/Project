@@ -1,0 +1,33 @@
+<%- include('../partials/header.ejs') %>
+<%- include('./mynav.ejs') %>
+
+<section>
+<h1>  </h1>
+<form method="post">
+
+<table class="table table-bordered w-50 mx-auto table-info mt-4">
+    <tbody>
+        <tr>
+            <td>user names</td> <td><input type="text" name="unm" value="<%= user.username %>"></td>
+        </tr>
+        <tr>
+            <td>password</td><td><input type="pwd" name="pwd" value="<%= user.password %>"></td>
+        </tr>
+        <tr>
+            <td>EMAIL</td><td><input type="mailid" name="emailid" value="<%= user.emailid %>"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><input type="submit" value="update" name="addbtn" class="btn btn-primary" ></td>
+        </tr>
+    </tbody>
+</table>
+<% if(msg) { %>
+    <p class="=alert alert-success w-50 mx-auto "> <%= msg %></p>
+    <% }%>
+
+</form>
+
+
+</section>
+
+<%- include('../partials/footer.ejs') %>

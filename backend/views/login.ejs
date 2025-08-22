@@ -1,0 +1,32 @@
+<%- include('./partials/header.ejs') %>
+
+<section>
+<h1>  </h1>
+<form method="post">
+
+<table class="table table-bordered w-50 mx-auto table-info mt-4">
+    <tbody>
+         <tr>
+            <td>EMAIL</td><td><input type="mailid" name="emailid"></td>
+        </tr>
+        <tr>
+            <td>password</td><td><input type="pwd" name="pwd"></td>
+        </tr>
+        <tr>
+            <td><input type="submit" name="loginbtn" value="login"></td>
+        </tr>
+    </tbody>
+</table>
+
+</form>
+<% if(msg) { %>
+
+    <%= msg %>
+
+    <% } %>
+
+
+</section>
+
+
+<%- include('./partials/footer.ejs') %>

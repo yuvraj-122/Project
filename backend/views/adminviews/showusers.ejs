@@ -1,0 +1,43 @@
+<%- include('../partials/header.ejs') %>
+<%- include('./mynav.ejs') %>
+
+<section>
+    
+<h1></h1>
+<!-- <%= userdata %> -->
+<table class="table table-bordered table-striped w-75 mx-auto mt-4 text-centre" style="box-shadow: 1px 1px 8px 1px black;">
+    <thead class="table-dark">
+        <tr>
+            <th>USERNAME</th>
+            <th>PASSWORD</th>
+            <th>EMAIL</th>
+            <th>ACTIVE</th>
+            <th>ROLE</th>
+            <th>JOINING DATE</th>
+            <th>Edit</th>
+            <th>DELETE</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% userdata.forEach ((user)=>{ %>
+        <tr>
+            <td> <%= user.username %> </td>
+            <td> <%= user.password %> </td>
+            <td> <%= user.emailid %> </td>
+            <td> <%= user.isActive %> </td>
+            <td> <%= user.hasrole %> </td>
+            <td> <%= new Date(user.regdata).toLocaleDateString() %> </td>
+            <td> <a href="/admin/edituser/<%= user._id %>"> Edit </a> </td>
+            <td> <a href="/admin/deleteuser/<%= user._id %>" class="btn btn-danger btn-sm"> DELETE </a> </td>
+        </tr>
+
+            <% }) %>
+    </tbody>
+</table>
+
+</section>
+
+
+
+
+<%- include('../partials/footer.ejs') %>
